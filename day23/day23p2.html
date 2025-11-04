@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            counter-reset: section;
+            color: aquamarine;
+            background-color: black;
+            font-style: italic;
+            padding: 20px;
+            margin: auto;
+
+
+        }
+        body:hover{
+            display: block;
+            opacity: .25;
+            float: right ;
+            background-color: wheat;
+            color: black;
+        }
+        h1{
+            counter-reset: subsection;
+            float: none;
+        }
+        h1::before{
+            counter-reset: subsection;
+            content: "*" counter(section) ".";
+            padding: 10px;
+            margin: 10px;
+            font-size: 55px;
+        }
+        h2::before{
+            counter-increment: subsection;
+            content: counter(section)"." counter(subsection) "";
+        }
+        h2{
+            padding: 1px;
+            margin: 10px;
+            float: left;
+        }
+    </style>
+</head>
+<body>
+ <h1> htmol/csss tiututoirla</h1>
+ <h2>JavaScript tiututoirla</h2>
+ <h2>htmoll</h2>
+ <h2>g=css</h2>
+ <h2> react .js</h2>
+ <h2> angular js</h2>
+ <h2> java coror</h2>
+ <h2> paras </h2>
+ <br>
+ <br>
+
+ <h1>Scripting Tutorials</h1>
+ <h2>JavaScript</h2>
+ <h2>jQuery</h2>
+ <h2>React</h2>
+ <h2>JavaScript</h2>
+ <h2>jQuery</h2>
+ <h2>React</h2>
+
+</body>
+</html>

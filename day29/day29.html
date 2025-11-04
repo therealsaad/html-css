@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body {
+         background-color: blanchedalmond;
+         color: black;
+    }
+    .tip{
+        position: relative;
+        display:inline-block;
+        border-bottom: 1px dotted black;
+    }
+    .tip .tiptext{
+        visibility: hidden;
+   width: 120px;
+   background-color: black;
+   color: #fff;
+   text-align: center;
+   border-radius: 6px;
+   padding: 5px 0;
+ 
+   position: absolute;
+   z-index: 1;
+       
+    }
+    .tip:hover .tiptext{
+        visibility: visible;
+    }
+    
+</style>
+</head>
+<body style="text-align:center;">
+ <h1> basic tooltip </h1>
+ <p>move the mouse over  the text </p>
+ <div class="tip"> 
+    hover on me 
+    <span class=" tiptext">AIT</span>
+   <p> note that the position of the tooltip text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt cupiditate, debitis suscipit architecto similique, ullam deserunt laboriosam sit quas facere ipsam obcaecati. Beatae aliquid libero porro? Dolores similique blanditiis commodi.</p>
+
+
+ </div>
+</body>
+</html>

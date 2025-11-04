@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.container {
+position: relative;
+}
+
+.black-box {
+position: relative;
+border: 2px solid rgb(49, 0, 0);
+height: 100px;
+margin: 30px;
+z-index: 2;background-color: aqua;
+font-size: 64px;
+}
+
+.gray-box {
+position: absolute;
+background: rgb(143, 0, 0);
+height: 160px;
+width: 80%;
+left: 50px;
+top: 150px;
+z-index: 4;
+font-size: 49px;
+}
+
+.green-box {
+position: absolute;
+background: rgb(0, 129, 0);
+width: 55%;
+left: 270px;
+top: -15px;
+height: 10  0px;
+z-index: -1;
+font-size: 48px;
+}
+div.over{
+    overflow: scroll;
+    z-index: 10;
+}
+</style>
+</head>
+<body>
+
+<h1>Overlapping elements</h1>
+
+<p>If two positioned elements overlap each other without a z-index specified, 
+the element defined last in the HTML code will be shown on top:</p>
+
+<div class= "container">
+
+<div class="gray-box">Gray box</div>
+<div class="green-box">Green box</div>
+<div class="black-box">Black box</div>
+</div>
+<div class="over"> ACADEMY OF INFORMATION
+    TECHNOLOGY
+    INNOVATION IN EDUCATION
+    
+    We are in training since 20+ years in Computer
+    Programming & Hardware Networking
+    
+    Microsoft .NET, Android development, C,
+    C++ MS SQL SERVER & CISCO'</div>
+
+</body>
+</html>

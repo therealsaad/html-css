@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div:hover{
+            transform: rotate(20deg);
+
+        }
+        
+        body{
+            background-color: rgb(206, 199, 192);
+
+        }
+        .test1{
+           
+            width: 250px;
+            border: 2px solid black;
+           float: left;
+            text-overflow: clip;
+            word-break: keep-all;
+            padding: 20px;
+            margin: 25px;
+            transform: translate(25px ,100px);
+
+
+        }
+        .test2
+        {
+            padding: 20px;
+            margin-left: 55px;
+           float: left;
+            width: 250px;
+            border: 2px solid black;
+           margin: 25px;
+            text-overflow: ellipsis;
+            word-break: break-all;
+            transform: scale(2,2);
+
+        }
+        
+        .test3{
+           
+            margin: 25px;
+           width: 250px;
+           border: 2px solid black;
+          float: left;
+           text-overflow: clip;
+           word-break: keep-all;
+           padding: 20px;
+           transform: scaleX(2);
+
+       }
+       .test4
+       {
+        margin: 25px;
+           padding: 20px;
+           margin-left: 55px;
+          float: left;
+           width: 250px;
+           border: 2px solid black;
+          transform: scaleY(2);
+           text-overflow: ellipsis;
+           word-break: break-all;
+
+       }
+        .test5{
+           margin: 25px;
+            width: 250px;
+            border: 2px solid black;
+           float: left;
+            text-overflow: clip;
+            word-break: keep-all;
+            padding: 20px;
+            transform: rotate(25deg );
+
+        }
+        .test6
+        {
+            padding: 20px;
+            margin-left: 55px;
+           float: left;
+            width: 250px;
+            border: 2px solid black;
+           margin: 25px;
+            text-overflow: ellipsis;
+            word-break: break-all;
+            transform: skew(25deg,6deg);
+        
+
+        }
+        .test7{
+           
+            width: 250px;
+            border: 2px solid black;
+           float: left;
+           margin: 25px;
+            text-overflow: clip;
+            word-break: keep-all;
+            padding: 20px;
+            transform: rotate(-30deg);
+
+        }
+        .test8
+        {
+            padding: 20px;
+            margin-left: 55px;
+           float: left;
+            width: 250px;
+            border: 2px solid black;
+           margin: 25px;
+            text-overflow: ellipsis;
+            word-break: break-all;
+            transform: matrix(1, -0.3, 0, 1, 0, 0);
+
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div>
+<!--<h1>The text-overflow Property</h1>
+-->  
+<p>The following two paragraphs contains a long text that will not fit in the box.</p>
+
+<h2>text-overflow: clip:</h2>
+<p class="test1">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test2">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test3">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test4">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test5">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test6">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+
+<h2>text-overflow: clip:</h2>
+<p class="test7">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test8">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test1">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test2">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test3">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test4">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test5">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test6">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+
+<h2>text-overflow: clip:</h2>
+<p class="test7">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test8">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test1">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test2">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test3">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test4">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+<h2>text-overflow: clip:</h2>
+<p class="test5">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test6">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+    
+
+<h2>text-overflow: clip:</h2>
+<p class="test7">ACADEMY OF  Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem magni aliquid culpa maxime dolores fugit. Tempore error omnis, eaque doloremque placeat minima iure culpa accusantium cum, repellat inventore consequatur animi?INGORMATION TECGNOLOGY!</p>
+
+<h2>text-overflow: ellipsis:</h2>
+<p class="test8">ACADEMY OF INGORMATION TECGNOLOGY! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse magnam, illo reiciendis at quas dicta autem aliquid velit vel officia quaerat temporibus, sunt accusantium aut veniam dolores ipsa consequatur!</p>
+</div>    
+</body>
+</html>

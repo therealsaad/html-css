@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    box-sizing: border-box;
+}
+input[type=text],select,textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #020101;
+    border-radius: 4px;
+    resize: vertical;
+
+}
+label   {
+    padding: 12px 12px 12px 0;
+    display: inline-block;
+}
+input[type=submit]{
+    background-color: #04aa04;
+    color: aliceblue;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    float: right;
+
+
+}
+input[type= submit]:hover{
+    background-color: #45a049;
+    padding: 20px;
+    margin: 10px;
+
+}
+.container{
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+.col-25{
+    float: left;
+    width: 25%;
+    margin-top: 6px;
+}
+.col-75{
+    float: left;
+    width: 75%;
+    margin-top: 6px;
+
+}
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+
+}
+@media screen and( max-width: 600px)
+{.col-25,.col-75,input[type=submit]  {
+ width: 100%;
+ margin-top: 0 ;
+}
+}
+p{
+    text-align: center;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+h1{
+    padding: 25px;
+    
+}
+    </style>
+</head>
+<body>
+    <h1>RESPOJNSIVE FORMRMMRMRMR</h1>
+<p>resdalfdbj kadofha kadjf saoin klnsh kdfjn adsfh hahjfd kjgdf  kldfhkj dhfhhikj j sga- hkh hkjdf
+    In particular, the mass, radius and orbital period of the innermost detectable planet seems to be a big signpost as to whether a system hosts an Earth-size, temperate planet or not.
+—Keith Cooper, Space.com, 16 Apr. 2025
+Nearly every ingredient is sourced from within a 30-mile radius.
+—Jeff Chu, Travel + Leisure, 13 Apr. 2025
+The wheelbase was shortened four inches to 110 inches, resulting in an improved turning radius, and the hood line was lowered.
+—David Krumboltz, Mercury News, 13 Apr. 2025
+At an altitude of 316 ft (96 m), for instance, the illuminated area has a radius of 137,000 sq ft (12,728 sq m) but an intensity of just 1 foot candle.
+—Ben Coxworth, New Atlas, 6 Apr. 2025
+       '
+</p>
+<div class="container">
+    <form action="">
+        <div class="row">
+            <div class="col-25">
+                <label for="fname">firstname</label>
+            </div>
+        <div  class="col-75">
+            <input type="text" id="fname" name="firstname" placeholder="THEREALSAAD">
+
+        </div>
+    </div>
+
+<div class=" row">
+    <div class="col-25">
+        <label for="lname"> lastname</label>
+
+    </div>
+    <div class="col-75">
+        <input type="text" id="lname" name="lastname" placeholder="last namme">
+
+
+    </div>
+
+</div>
+<div class="row">
+    <div class="col-25">
+        <label for="country"> country</label>
+
+    </div>
+
+<div class="col-75">
+    <select name="country" id="country">
+        <option value="america"> AMERICA</option>
+        <option value="india"> INDIA</option>
+        <option value="pakistan"> PAKISTAN</option>
+        <option value="mexico"> MEXICO</option>
+        <option value="france"> FRANCE</option>
+        <option value="bali"> BALI</option>
+        <option value="thailand"> THAILAND</option>
+        <option value="dubai"> DUBAI</option>
+
+    </select>
+</div>
+</div>
+<div class="row">
+    <div class=" col-25">
+    <label for="subjectt"> subject</label>
+
+</div>
+<div class="col-75">
+    <textarea name="subject" id="subject" placeholder=" write something here:/......." style="height: 200px;"></textarea>
+
+
+</div>
+</div>
+<br>
+<div class="row">
+    <input type="submit" name="submit" id="submit" value="submit">
+
+</div>
+    </form>
+</div>
+
+
+
+
+</body>
+</html>

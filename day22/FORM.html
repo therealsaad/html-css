@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    box-sizing: border-box;
+}
+input[type=text],select,textarea{
+    width: 25%;
+    padding: 12px;
+    border: 1px solid #020101;
+    border-radius: 4px;
+    resize: vertical;
+
+}
+label   {
+    padding: 1px 1px 1px 0;
+    display: inline-block;
+    font-size: 32px;
+}
+input[type=submit]{
+    background-color: #1d4a1d;
+    color: aliceblue;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 125px;
+    cursor: pointer;
+    float: right;
+    
+
+
+}
+input[type= submit]:hover{
+    background-color: #000000;
+    padding: 20px;
+    margin: 10px;
+
+}
+.container{
+    border-radius: 5px;
+    background-color: #a0d59a;
+    padding: 20px;
+    width: 99%;
+}
+.col-25{
+    float: left;
+    width: 25%;
+    margin-top: 6px;
+}
+.col-75{
+    float: left;
+    width:100%;
+    margin-top: 6px;
+    
+
+}
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+
+}
+@media screen and( max-width: 600px)
+{.col-25,.col-75,input[type=submit]  {
+ width: 100%;
+ margin-top: 0 ;
+}
+}
+p{
+    text-align: center;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+h1 ,h2{
+    padding: 5px;
+ text-align: center;
+
+}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1 > AIR (ACADEMY OF INFO & CO...) ....</h1>
+
+    <h2>    registration form</h2>
+
+    <form action="">
+        <div class="row">
+            <div class="col-25">
+                <label for="fname">student_info</label>
+            </div>
+        <div  class="col-75">
+            <input type="text" id="fname" name="firstname" placeholder="The">
+            <input type="text" id="fname" name="firstname" placeholder="REAL">
+            <input type="text" id="fname" name="firstname" placeholder="SAAD">
+
+        </div>
+    </div>
+
+<div class=" row">
+    <div class="col-25">
+        <label for="dateofbirth">date of birth</label>
+        <label for="country">&nationality</label>
+
+    </div>
+    <div class="col-75">
+        <input type="date" id="dateofbirth" name="dateofbirth" placeholder="dob">
+        <input type="text" id="studentid" name="studentid" placeholder=" student_id">
+        
+       
+  
+    <select name="country" id="country">
+        <option value="america"> AMERICA</option>
+        <option value="india"> INDIA</option>
+        <option value="pakistan"> PAKISTAN</option>
+        <option value="mexico"> MEXICO</option>
+        <option value="france"> FRANCE</option>
+        <option value="bali"> BALI</option>
+        <option value="thailand"> THAILAND</option>
+        <option value="dubai"> DUBAI</option>
+
+    </select>
+
+    </div>
+
+</div>
+<div class="row">
+    <div class="col-25">
+       
+</div>
+</div>
+<div class="row">
+    <div class=" col-25">
+    <label for="ADDRESS"> ADDRESS</label>
+
+</div>
+<div class="col-75">
+    <textarea name="address" id="ADDRESS" placeholder=" street address" style="width:75%;"></textarea>
+    <textarea name="address" id="ADDRESS" placeholder=" city" style="width:25%;"></textarea>
+    <textarea name="address" id="ADDRESS" placeholder=" state" style="width:25%;"></textarea>
+
+
+</div>
+</div>
+<div class="row">
+    <div class=" col-25">
+    <label for="contact info"> contact info</label>
+
+</div>
+<div class="col-75">
+    
+    <input type="text" name="address" id="ADDRESS" placeholder=" city" style="width:25%;"></textarea>
+    <input type="text" name="address" id="ADDRESS" placeholder=" state" style="width:25%;"></textarea>
+
+
+</div>
+</div>
+<br>
+<div class="row">
+    <input type="submit" name="submit" id="submit" value="submit">
+
+</div>
+    </form>
+</div>
+
+
+
+
+</body>
+</html>

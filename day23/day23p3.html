@@ -1,0 +1,53 @@
+   <!DOCTYPE html>
+      <html>
+      <head>
+      <style>
+      
+      ol {
+          counter-reset: section;
+          list-style-type: none;
+          font-size: 44px;
+          margin: 10px;
+          background-color: antiquewhite;
+      }
+      
+      li::before {
+          counter-increment: section;
+          content: counters(section,".") " ";
+      }
+      
+      </style>
+      </head>
+      <body>
+      
+      <ol>
+          <li>AIT</li>
+          <li>AIT 
+          <ol>
+
+              <li>AIT</li>
+              <li>AIT</li>
+              <li>AIT
+              <ol>
+
+              <li>AIT</li>
+              <li>AIT</li>
+              <li>AIT</li>
+              </ol>
+
+              </li>
+              <li>AIT</li>
+          </ol>
+          
+          </li>
+          <li>AIT</li>
+          <li>AIT</li>
+          </ol>
+
+      <ol>
+          <li>AIT</li>
+          <li>AIT</li>
+      </ol>
+      
+      </body>
+      </html>
